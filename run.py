@@ -2,6 +2,8 @@ import RPi.GPIO as GPIO
 import time
 import os
 
+import utils.transport
+import utils.session
 #adjust for where your switch is connected
 buttonPinA = 23
 buttonPinB = 22
